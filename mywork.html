@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Work - Maheswari</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #1e1e2f, #3d3d5c);
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #dda0dd;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #2b2b3f;
+      border-radius: 15px;
+      padding: 20px;
+      transition: transform 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      color: #dda0dd;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #dda0dd;
+      text-decoration: underline;
+      font-weight: bold;
+    }
+
+    .back {
+      display: block;
+      text-align: center;
+      margin-top: 40px;
+      font-weight: bold;
+      color: #ccc;
+    }
+
+    .back:hover {
+      color: #dda0dd;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Projects</h1>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Weather Forecast App</h3>
+      <p>A web app that displays weather conditions and a 5-day forecast using real-time API integration.</p>
+      <a href="#" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Personal Portfolio Website</h3>
+      <p>This portfolio showcases my experience, skills, certifications, and projects with modern design and responsiveness.</p>
+      <a href="#" target="_blank">View Site</a>
+    </div>
+
+    <div class="card">
+      <h3>AI-based Price Predictor</h3>
+      <p>Developed during my internship using Python, Matplotlib, and cloud dashboards for live price trend analysis.</p>
+      <a href="#" target="_blank">See Dashboard</a>
+    </div>
+  </div>
+
+  <a class="back" href="index.html">← Back to Portfolio</a>
+</body>
+</html>

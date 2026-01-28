@@ -1,0 +1,38 @@
+header {
+  background: rgba(0,0,0,0.8);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+  padding: 15px 30px;
+  display: flex;
+  flex-wrap: wrap;  /* ✅ Allows wrapping on small screens */
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;      /* ✅ Wraps items to next line if needed */
+  gap: 20px;            /* Slightly smaller gap to avoid overflow */
+  justify-content: flex-end;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s, border-bottom 0.3s;
+  white-space: nowrap;  /* ✅ Prevents word wrap inside links */
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #dda0dd;
+  border-bottom: 2px solid #dda0dd;
+}

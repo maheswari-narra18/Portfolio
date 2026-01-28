@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('images/background.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: #eee;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      min-height: 100vh;
+      position: relative;
+      z-index: 0;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+    header {
+      background: rgba(0,0,0,0.8);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 999;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      color: #dda0dd;
+      font-weight: bold;
+      font-size: 1.6rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: default;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+    nav ul li a {
+      color: #eee;
+      text-decoration: none;
+      font-weight: 600;
+      padding-bottom: 5px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.3s, border-bottom 0.3s;
+    }
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #dda0dd;
+      border-bottom: 2px solid #dda0dd;
+    }
+    section {
+      padding: 100px 20px 60px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h1, h2 {
+      margin-bottom: 20px;
+      color: #dda0dd;
+    }
+    p, ul {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: disc inside;
+    }
+    a.btn {
+      display: inline-block;
+      background-color: #dda0dd;
+      color: #121212;
+      padding: 12px 30px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    a.btn:hover {
+      background-color: #bb88bb;
+      color: white;
+    }
+    #certifications a {
+      color: white;
+      text-decoration: underline;
+    }
+    #certifications a:hover {
+      color: #dda0dd;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+      color: #aaa;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Narra V V L Maheswari</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#Internship&experience">Internship&experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home">
+  <h1>Welcome to My Portfolio</h1>
+  <p>Hi, I'm Maheswari, a final-year Computer Science Engineering student. This is my personal website where I showcase my skills, certifications, and experience.</p>
+  <!-- ✅ Updated button to open a new page in new tab -->
+  <a href="mywork.html" class="btn" target="_blank">View My Work</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am Narra V V Leela Maheswari, currently pursuing my final year in Computer Science Engineering at Sri Padmavathi Mahila Viswavidyalayam. I’m passionate about programming, artificial intelligence, and web development. I hold certifications in AI (Codsoft), Data Visualization (Infosys), and more. My key skills include C, Python, HTML, CSS, and JavaScript.
+  </p>
+</section>
+
+<section id="Internship&experience">
+  <h2>Internship & Experience</h2>
+
+  <h3>Infosys | Data Visualization Intern <span style="font-weight: normal;">(Oct 2024 – Dec 2024)</span></h3>
+  <ul>
+    <li>Contributed to the “Dynamic Price Prediction” project using Python, Matplotlib, Plotly, and Tableau.</li>
+    <li>Built interactive dashboards to support better decision-making for stakeholders.</li>
+    <li>Deployed data visualizations on cloud platforms, ensuring real-time updates and scalability.</li>
+  </ul>
+
+  <h3>Community Service Project <span style="font-weight: normal;">(May 2024 – June 2024)</span></h3>
+  <ul>
+    <li>Collaborated with the Government of Andhra Pradesh on a student development initiative.</li>
+    <li>Mentored and managed 30+ students, promoting learning and academic growth.</li>
+  </ul>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul>
+    <li>
+      <a href="Privacy and Security in Online Social Media.pdf" target="_blank">
+        Privacy and Security in Online Social Media – NPTEL (Jan–Apr 2024)
+      </a>
+    </li>
+    <li>
+      <a href="Affective Computing.pdf" target="_blank">
+        Affective Computing – NPTEL (Jan–Apr 2025)
+      </a>
+    </li>
+    <li>
+      <a href="EXCELR-197200-Narra V V Leela Maheswari.pdf" target="_blank">
+        Python Full Stack Internship – ExcelR & APSCHE (May–July 2025)
+      </a>
+    </li>
+    <li>
+      <a href="N.V.V.Leela Maheswari  (1).pdf" target="_blank">
+        Artificial Intelligence Internship – Codsoft (Aug 2024)
+      </a>
+    </li>
+    <li>
+      <a href="1-a948c7a7-e337-4f42-9cad-f0a2f96180ce.pdf" target="_blank">
+        OptiPrice Prognosticator Internship – Wingspan (Oct–Dec 2024)
+      </a>
+    </li>
+  </ul>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <p>You can view or download my complete resume below:</p>
+  <a href="Maheswari_Narra_Resume.pdf" class="btn" target="_blank">View Resume</a>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:maheswarinarra@gmail.com">maheswarinarra@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/maheswari-narra-849378312/" target="_blank">maheswari-narra</a></p>
+  <p>GitHub: <a href="https://github.com/maheswari-narra18" target="_blank">maheswari-narra18</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Narra V V Leela Maheswari. All rights reserved.</p>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll("section");
+  const navLinks = document.querySelectorAll("nav ul li a");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 150;
+      if (pageYOffset >= sectionTop) {
+        current = section.getAttribute("id");
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.remove("active");
+      if (link.getAttribute("href") === `#${current}`) {
+        link.classList.add("active");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
